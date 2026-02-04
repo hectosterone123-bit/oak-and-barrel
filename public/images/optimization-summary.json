@@ -1,0 +1,148 @@
+{
+  "total_images": 14,
+  "successful": 14,
+  "total_size_bytes": 1732796,
+  "total_size": "1.65 MB",
+  "images": [
+    {
+      "name": "hero-bg",
+      "success": true,
+      "path": "C:\\Users\\hecto\\OneDrive\\Documents\\website with ai\\public\\images\\hero-bg.webp",
+      "relative_path": "/images/hero-bg.webp",
+      "original_size": "1920x1280",
+      "final_size": "1920x1280",
+      "file_size": "294.3 KB",
+      "file_size_bytes": 301412
+    },
+    {
+      "name": "cta-bg",
+      "success": true,
+      "path": "C:\\Users\\hecto\\OneDrive\\Documents\\website with ai\\public\\images\\cta-bg.webp",
+      "relative_path": "/images/cta-bg.webp",
+      "original_size": "1920x1280",
+      "final_size": "1920x1280",
+      "file_size": "161.2 KB",
+      "file_size_bytes": 165094
+    },
+    {
+      "name": "menu-hero",
+      "success": true,
+      "path": "C:\\Users\\hecto\\OneDrive\\Documents\\website with ai\\public\\images\\menu-hero.webp",
+      "relative_path": "/images/menu-hero.webp",
+      "original_size": "1920x1280",
+      "final_size": "1920x1280",
+      "file_size": "444.3 KB",
+      "file_size_bytes": 454922
+    },
+    {
+      "name": "about-hero",
+      "success": true,
+      "path": "C:\\Users\\hecto\\OneDrive\\Documents\\website with ai\\public\\images\\about-hero.webp",
+      "relative_path": "/images/about-hero.webp",
+      "original_size": "1920x1440",
+      "final_size": "1920x1440",
+      "file_size": "436.1 KB",
+      "file_size_bytes": 446598
+    },
+    {
+      "name": "our-story",
+      "success": true,
+      "path": "C:\\Users\\hecto\\OneDrive\\Documents\\website with ai\\public\\images\\our-story.webp",
+      "relative_path": "/images/our-story.webp",
+      "original_size": "800x600",
+      "final_size": "800x600",
+      "file_size": "85.2 KB",
+      "file_size_bytes": 87194
+    },
+    {
+      "name": "steak-ribeye",
+      "success": true,
+      "path": "C:\\Users\\hecto\\OneDrive\\Documents\\website with ai\\public\\images\\steak-ribeye.webp",
+      "relative_path": "/images/steak-ribeye.webp",
+      "original_size": "400x267",
+      "final_size": "400x267",
+      "file_size": "25.6 KB",
+      "file_size_bytes": 26198
+    },
+    {
+      "name": "steak-filet",
+      "success": true,
+      "path": "C:\\Users\\hecto\\OneDrive\\Documents\\website with ai\\public\\images\\steak-filet.webp",
+      "relative_path": "/images/steak-filet.webp",
+      "original_size": "400x225",
+      "final_size": "400x225",
+      "file_size": "13.5 KB",
+      "file_size_bytes": 13822
+    },
+    {
+      "name": "steak-tomahawk",
+      "success": true,
+      "path": "C:\\Users\\hecto\\OneDrive\\Documents\\website with ai\\public\\images\\steak-tomahawk.webp",
+      "relative_path": "/images/steak-tomahawk.webp",
+      "original_size": "400x267",
+      "final_size": "400x267",
+      "file_size": "21.2 KB",
+      "file_size_bytes": 21660
+    },
+    {
+      "name": "sushi-dragon-roll",
+      "success": true,
+      "path": "C:\\Users\\hecto\\OneDrive\\Documents\\website with ai\\public\\images\\sushi-dragon-roll.webp",
+      "relative_path": "/images/sushi-dragon-roll.webp",
+      "original_size": "400x710",
+      "final_size": "400x710",
+      "file_size": "75.8 KB",
+      "file_size_bytes": 77588
+    },
+    {
+      "name": "sushi-sashimi",
+      "success": true,
+      "path": "C:\\Users\\hecto\\OneDrive\\Documents\\website with ai\\public\\images\\sushi-sashimi.webp",
+      "relative_path": "/images/sushi-sashimi.webp",
+      "original_size": "400x267",
+      "final_size": "400x267",
+      "file_size": "15.6 KB",
+      "file_size_bytes": 16018
+    },
+    {
+      "name": "burger-wagyu",
+      "success": true,
+      "path": "C:\\Users\\hecto\\OneDrive\\Documents\\website with ai\\public\\images\\burger-wagyu.webp",
+      "relative_path": "/images/burger-wagyu.webp",
+      "original_size": "400x332",
+      "final_size": "400x332",
+      "file_size": "14.3 KB",
+      "file_size_bytes": 14634
+    },
+    {
+      "name": "beer-flight",
+      "success": true,
+      "path": "C:\\Users\\hecto\\OneDrive\\Documents\\website with ai\\public\\images\\beer-flight.webp",
+      "relative_path": "/images/beer-flight.webp",
+      "original_size": "400x267",
+      "final_size": "400x267",
+      "file_size": "8.1 KB",
+      "file_size_bytes": 8286
+    },
+    {
+      "name": "event-jazz",
+      "success": true,
+      "path": "C:\\Users\\hecto\\OneDrive\\Documents\\website with ai\\public\\images\\event-jazz.webp",
+      "relative_path": "/images/event-jazz.webp",
+      "original_size": "600x450",
+      "final_size": "600x450",
+      "file_size": "77.5 KB",
+      "file_size_bytes": 79344
+    },
+    {
+      "name": "event-acoustic",
+      "success": true,
+      "path": "C:\\Users\\hecto\\OneDrive\\Documents\\website with ai\\public\\images\\event-acoustic.webp",
+      "relative_path": "/images/event-acoustic.webp",
+      "original_size": "600x400",
+      "final_size": "600x400",
+      "file_size": "19.6 KB",
+      "file_size_bytes": 20026
+    }
+  ]
+}
